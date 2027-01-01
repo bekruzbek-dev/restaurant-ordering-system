@@ -98,3 +98,11 @@ This project is actively maintained. Upcoming milestones include:
 This project is open-sourced under the **MIT License**. You are free to copy, modify, and distribute the work for both personal and commercial use. 
 
 *Designed and Developed passionately in Bangladesh.* 🇧🇩
+
+---
+
+## ✍️ Muallif / Author
+
+**Eraliyev Behruzbek**
+
+This project is authored and maintained by **Eraliyev Behruzbek**.
