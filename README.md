@@ -101,8 +101,8 @@ This project is open-sourced under the **MIT License**. You are free to copy, mo
 
 ---
 
-## ✍️ Muallif / Author
+## ✍️ Project Attribution
 
-**Eraliyev Behruzbek**
+**Moslashtirgan va joylashtirgan / Customized and deployed by: Eraliyev Behruzbek**
 
-This project is authored and maintained by **Eraliyev Behruzbek**.
+Original project credits are retained.
