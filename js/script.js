@@ -254,8 +254,9 @@ async function init() {
     if (tableFromURL) {
         setTable(tableFromURL);
     } else {
-        // Redirect to Management Dashboard if no table is selected
-        window.location.href = 'management/';
+        // Public demo: open the menu at table 1 when visitors arrive without a QR parameter.
+        // Restaurants can still use their own QR links with ?table=TABLE_NUMBER.
+        setTable('1');
     }
 
     setupEventListeners();
