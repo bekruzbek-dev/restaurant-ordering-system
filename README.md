@@ -106,10 +106,3 @@ This project is open-sourced under the **MIT License**. You are free to copy, mo
 **Eraliyev Behruzbek**
 
 This project is authored and maintained by **Eraliyev Behruzbek**.
-
----
-
-## 📬 Muallif va aloqa / Author & Contact
-
-**Muallif / Author:** Eraliyev Behruzbek  
-**Telefon / Phone:** [+998 97 169 08 07](tel:+998971690807)
